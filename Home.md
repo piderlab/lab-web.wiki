@@ -13,6 +13,11 @@ title: ＜ここにタイトルを入力＞
 
 のように記述してください（[Front-matter形式](https://qiita.com/amay077/items/e27f9b4e2374b70a5dfb)）。
 
+## Google検索設定など
+
+- https://search.google.com/search-console?resource_id=https%3A%2F%2Fpiderlab.deno.dev%2F
+- 更新したときは↑から「インデックス登録リクエスト」すると検索結果への反映が速くなります。
+
 ### その他
 
 現在の研究室ホームページはシンプルな静的ファイルサーバーです。<br>
